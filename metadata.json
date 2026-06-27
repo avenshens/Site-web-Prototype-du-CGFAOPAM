@@ -1,0 +1,6 @@
+{
+  "name": "CGFAOPAM",
+  "description": "Application web officielle du Comité de gestion du FAO et du PAM (CGFAOPAM), facilitant la gestion des programmes agricoles, d'alimentation scolaire, les statistiques d'impact, les démarches en ligne pour les coopératives et l'assistance par intelligence artificielle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
